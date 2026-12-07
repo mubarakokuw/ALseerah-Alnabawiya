@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>السيرة النبوية — المختصر في السيرة النبوية للشيخ موسى العازمي</title>
 <meta name="description" content="استمع إلى برنامج «في ظلال السيرة»، واقرأ كتاب «المختصر في السيرة النبوية» للشيخ موسى العازمي.">
-<meta name="theme-color" content="#5a1a35">
+<meta name="theme-color" content="#f5efe6">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -16,13 +16,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg1:#7a2745;--bg2:#3f1226;--card:rgba(255,255,255,.07);--line:rgba(244,213,132,.28);--ink:#fff4ea;--muted:#e3bccb;--gold:#f4d584;--gold2:#e0a93f;--pink:#ff8fb8;--dk:#4a1428;--r:16px}
+:root{--bg1:#f5efe6;--bg2:#ece3d2;--card:#fbf7f0;--line:#e0d5c1;--ink:#3e3a35;--muted:#7a6f62;--gold:#587357;--gold2:#a07c58;--pink:#b98a64;--dk:#2f3a2f;--sage:#8fa68e;--sh:#5a462826;--r:16px}
 *{box-sizing:border-box}
-html{background:#43132a;scroll-behavior:smooth}
-body{margin:0;min-height:100vh;background:linear-gradient(135deg,var(--bg1) 0%,var(--bg2) 75%);color:var(--ink);font-family:'Tajawal','Amiri',Tahoma,sans-serif;line-height:1.8;font-size:17px}
+html{background:#f5efe6;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:linear-gradient(135deg,#fbf7f0 0%,var(--bg1) 40%,var(--bg2) 100%);color:var(--ink);font-family:'Tajawal','Amiri',Tahoma,sans-serif;line-height:1.8;font-size:17px}
 a{color:var(--gold)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.ticker{border-bottom:2px solid var(--gold);background:rgba(0,0,0,.18);overflow:hidden;white-space:nowrap;padding:6px 0;font-family:'Amiri',serif;font-size:1.25rem;color:var(--gold)}
+.ticker{border-bottom:2px solid var(--gold);background:#efe6d5;overflow:hidden;white-space:nowrap;padding:6px 0;font-family:'Amiri',serif;font-size:1.25rem;color:var(--gold)}
 .track{display:inline-flex;gap:26px;animation:tk 70s linear infinite}
 .track i{font-style:normal;color:var(--pink)}
 @keyframes tk{to{transform:translateX(50%)}}
@@ -33,38 +33,38 @@ a{color:var(--gold)}
 .btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 20px;border-radius:99px;font:inherit;font-size:.95rem;cursor:pointer;text-decoration:none;display:inline-block}
 .btn:hover{border-color:var(--gold)}
 .btn:disabled{opacity:.4;cursor:default}
-.btn.gold{background:linear-gradient(#f8e3a0,var(--gold2));color:var(--dk);border:0;font-weight:700}
+.btn.gold{background:linear-gradient(#b2c5b1,#8fa68e);color:var(--dk);border:0;font-weight:700}
 #insHelp{max-width:560px;margin:14px auto 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;font-size:.95rem}
 .tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:10px 5vw}
 .tabs button{padding:10px 24px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:500;cursor:pointer}
-.tabs button[aria-selected="true"]{background:linear-gradient(#f8e3a0,var(--gold2));color:var(--dk);border-color:transparent;font-weight:700}
+.tabs button[aria-selected="true"]{background:linear-gradient(#b2c5b1,#8fa68e);color:var(--dk);border-color:transparent;font-weight:700}
 .view{max-width:980px;margin:auto;padding:3vh 5vw 5vh}
 .view[hidden]{display:none}
 h2{font-size:1.9rem;margin:0 0 2px;color:var(--gold)}
 .sub{color:var(--muted);margin:0 0 20px}
-.box,.now,.page,.card,ul.list button{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.box,.now,.page,.card,ul.list button{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 2px 10px var(--sh)}
 .player{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:start}
 .now{padding:20px;position:sticky;top:12px}
 .now h3{margin:0 0 4px;font-size:1.4rem;color:var(--gold)}
 .now p{margin:0 0 12px;color:var(--muted);font-size:.95rem}
 .now audio{width:100%;margin:6px 0 10px}
-.now .msg{background:rgba(244,213,132,.14);border-radius:10px;padding:10px 12px;font-size:.92rem}
+.now .msg{background:rgba(143,166,142,.18);border-radius:10px;padding:10px 12px;font-size:.92rem}
 ul.list{list-style:none;margin:0;padding:0 0 0 4px;display:grid;gap:8px;max-height:70vh;overflow:auto}
 ul.list li[hidden]{display:none}
 .search{width:100%;padding:10px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
 ul.list button{width:100%;text-align:right;display:flex;gap:12px;align-items:center;padding:12px 14px;color:var(--ink);font:inherit;cursor:pointer}
-ul.list button[aria-current="true"]{border-color:var(--gold);background:rgba(244,213,132,.15)}
-ul.list .n{flex:none;min-width:34px;height:34px;padding:0 8px;border-radius:99px;background:rgba(244,213,132,.18);color:var(--gold);display:grid;place-items:center;font-weight:700}
+ul.list button[aria-current="true"]{border-color:var(--gold);background:rgba(143,166,142,.22)}
+ul.list .n{flex:none;min-width:34px;height:34px;padding:0 8px;border-radius:99px;background:rgba(143,166,142,.26);color:var(--gold);display:grid;place-items:center;font-weight:700}
 ul.list small{display:block;color:var(--muted)}
 .book{display:grid;grid-template-columns:240px 1fr;gap:24px}
 .toc{display:grid;gap:6px;align-content:start}
 .toc button{text-align:right;padding:9px 12px;border-radius:10px;border:1px solid transparent;background:none;color:var(--ink);font:inherit;cursor:pointer}
-.toc button[aria-current="true"]{background:rgba(244,213,132,.15);border-color:var(--gold);font-weight:700}
+.toc button[aria-current="true"]{background:rgba(143,166,142,.22);border-color:var(--gold);font-weight:700}
 .vtools{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
 .vtools .btn{padding:6px 14px}
 .vtools.bot{margin:12px 0 0}
 .vtools.bot .btn{min-width:130px}
-#toc{padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:#4a1428;color:var(--ink);font:inherit;max-width:100%}
+#toc{padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;max-width:100%}
 .vtools input{width:70px;padding:5px 8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;text-align:center}
 .pv{direction:ltr;overflow-x:auto;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px}
 .pv canvas{background:#fff;border-radius:6px;max-width:none}
@@ -80,19 +80,25 @@ ul.list small{display:block;color:var(--muted)}
 .card{padding:14px 16px}
 .card b{display:block;color:var(--gold);font-size:1.05rem}
 .card span{color:var(--muted);font-size:.93rem}
-.fnote{background:rgba(244,213,132,.14);border-radius:var(--r);padding:12px 16px;margin-bottom:14px;font-size:.95rem}
+.fnote{background:rgba(143,166,142,.18);border-radius:var(--r);padding:12px 16px;margin-bottom:14px;font-size:.95rem}
 ul.list li{display:flex;gap:6px}
 ul.list li>button:first-child{flex:1;width:auto}
 ul.list .pg{width:50px;flex:none;justify-content:center;padding:0;font-size:1.2rem}
 .qbox{padding:20px;text-align:center}
 .qq{font-size:1.4rem;color:var(--gold);margin:0 0 14px;line-height:1.6}
 .qo{display:block;width:100%;margin:8px 0;padding:12px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:1.1rem;cursor:pointer}
-.qo.ok{background:rgba(111,207,151,.25);border-color:#6fcf97}
-.qo.bad{background:rgba(255,143,184,.25);border-color:var(--pink)}
+.qo.ok{background:rgba(143,166,142,.3);border-color:#6f8a6e}
+.qo.bad{background:rgba(201,138,120,.25);border-color:var(--pink)}
 .qf{min-height:1.8em;margin:8px 0;font-weight:700}
 .qs{font-size:2.4rem}
 .qp{color:var(--muted);font-size:.9rem;margin:0 0 10px}
 .qacts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.lintro{margin-bottom:14px}
+.dalil{border-inline-start:4px solid var(--gold2);background:var(--card);border-radius:var(--r);padding:12px 16px;margin:0 0 10px;font-family:'Amiri',serif;font-size:1.25rem;line-height:2}
+.dalil small{display:block;font-family:'Tajawal',sans-serif;font-size:.85rem;color:var(--muted);line-height:1.6}
+.lh{color:var(--gold);font-size:1.3rem;margin:24px 0 10px}
+.sn{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:99px;background:rgba(143,166,142,.26);color:var(--gold);font-style:normal;font-size:.9rem;margin-inline-end:8px;vertical-align:1px}
+#lbody .grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 footer{text-align:center;color:var(--muted);padding:4vh 5vw;font-size:.92rem}
 @media (max-width:760px){ul.list{max-height:55vh}.player,.book{grid-template-columns:1fr}.now{position:static}.toc{grid-auto-flow:column;overflow-x:auto;padding-bottom:6px;max-height:none}.toc button{white-space:nowrap}}
 </style>
@@ -152,6 +158,15 @@ footer{text-align:center;color:var(--muted);padding:4vh 5vw;font-size:.92rem}
   <div class="tabs" id="ftabs" role="tablist"></div>
   <div class="fnote" id="fnote"></div>
   <div class="grid" id="fgrid"></div>
+</section>
+
+<section id="learn" class="view">
+  <h2>أتعلم ديني الإسلام</h2>
+  <p class="sub">دروس مبسّطة في التوحيد والوضوء والصلاة وأركان الإسلام والإيمان، مأخوذة من القرآن والسنة.</p>
+  <div class="tabs" id="ltabs" role="tablist"></div>
+  <div class="fnote lintro" id="lintro"></div>
+  <div id="lbody"></div>
+  <p class="note" id="lnote" hidden></p>
 </section>
 
 <footer>نسأل الله أن ينفع بهذا العمل. صلى الله وسلم على نبينا محمد.</footer>
@@ -751,8 +766,27 @@ FAM.forEach((g,i)=>{
   $("ftabs").appendChild(b);
 });
 
+/* ===== تعلّم ديني ===== */
+const LRN = [{"k": "التوحيد حق الله على العبيد", "intro": "التوحيد هو إفراد الله وحده بالعبادة، وهو أعظم حق لله على عباده، وهو الغاية التي خُلق الخلق لأجلها، ومن أجله أُرسلت الرسل وأُنزلت الكتب.", "ev": [["﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ﴾", "الذاريات ٥٦"], ["﴿وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَّسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ﴾", "النحل ٣٦"], ["«يَا مُعَاذُ، أَتَدْرِي مَا حَقُّ اللَّهِ عَلَى الْعِبَادِ؟ وَمَا حَقُّ الْعِبَادِ عَلَى اللَّهِ؟ قُلْتُ: اللَّهُ وَرَسُولُهُ أَعْلَمُ. قَالَ: فَإِنَّ حَقَّ اللَّهِ عَلَى الْعِبَادِ أَنْ يَعْبُدُوهُ وَلَا يُشْرِكُوا بِهِ شَيْئًا، وَحَقَّ الْعِبَادِ عَلَى اللَّهِ أَنْ لَا يُعَذِّبَ مَنْ لَا يُشْرِكُ بِهِ شَيْئًا»", "متفق عليه"]], "groups": [{"h": "أقسام التوحيد", "num": false, "items": [["ما هو التوحيد؟", "أن تعتقد وتُقِرّ أن الله وحده هو الرب الخالق الرازق المدبّر، وأنه وحده المستحق للعبادة، وله الأسماء الحسنى والصفات العليا."], ["توحيد الربوبية", "الإيمان بأن الله وحده الخالق والرازق والمالك والمدبّر لكل شيء."], ["توحيد الألوهية (العبادة)", "صرف جميع العبادات لله وحده: الدعاء، والذبح، والنذر، والتوكل، والخوف، والرجاء، والاستعانة. فلا يُدعى معه أحد."], ["توحيد الأسماء والصفات", "الإيمان بما ثبت لله من الأسماء والصفات في القرآن والسنة، على الوجه اللائق به سبحانه، دون تشبيه ولا تعطيل."]]}, {"h": "الشرك وثمرة التوحيد", "num": false, "items": [["الشرك", "صرف شيء من العبادة لغير الله، وهو أعظم الذنوب. قال تعالى: ﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَاءُ﴾ (النساء ٤٨)."], ["ثمرة التوحيد", "الأمن والهداية في الدنيا، والنجاة من الخلود في النار في الآخرة. قال تعالى: ﴿الَّذِينَ آمَنُوا وَلَمْ يَلْبِسُوا إِيمَانَهُم بِظُلْمٍ أُولَٰئِكَ لَهُمُ الْأَمْنُ وَهُم مُّهْتَدُونَ﴾ (الأنعام ٨٢)."]]}], "note": ""}, {"k": "معنى لا إله إلا الله", "intro": "كلمة التوحيد، ومفتاح الجنة، وأول أركان الإسلام. ومعناها: لا معبود بحق إلا الله.", "ev": [["﴿فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ﴾", "محمد ١٩"], ["﴿ذَٰلِكَ بِأَنَّ اللَّهَ هُوَ الْحَقُّ وَأَنَّ مَا يَدْعُونَ مِن دُونِهِ هُوَ الْبَاطِلُ﴾", "الحج ٦٢"], ["«مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ دَخَلَ الْجَنَّةَ»", "رواه مسلم"]], "groups": [{"h": "فهم الكلمة", "num": false, "items": [["المعنى", "لا معبود بحق إلا الله. فالعبادة حق لله وحده، وكل ما يُعبد من دونه باطل."], ["ركنا الكلمة", "النفي «لا إله»: نفي الألوهية عن كل ما سوى الله. والإثبات «إلا الله»: إثبات الألوهية لله وحده."], ["ليس معناها «لا خالق إلا الله»", "فقد كان مشركو قريش يقرّون بأن الله هو الخالق، ومع ذلك لم يدخلوا في الإسلام لأنهم عبدوا معه غيره. قال تعالى: ﴿وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ لَيَقُولُنَّ اللَّهُ﴾ (لقمان ٢٥)."], ["تمام الشهادة", "شهادة أن محمدًا رسول الله تعني: طاعته فيما أمر، وتصديقه فيما أخبر، واجتناب ما نهى عنه وزجر، وألا يُعبد الله إلا بما شرع."]]}, {"h": "شروط لا إله إلا الله السبعة", "num": true, "items": [["العلم", "أن تعلم معناها نفيًا وإثباتًا."], ["اليقين", "أن تقولها موقنًا بها لا يخالطك شك."], ["القبول", "أن تقبل ما دلّت عليه بقلبك ولسانك، ولا تردّه."], ["الانقياد", "أن تستسلم لله وتعمل بما دلّت عليه الكلمة."], ["الصدق", "أن تقولها صادقًا من قلبك، لا نفاقًا."], ["الإخلاص", "أن تُخلص العمل لله وحده، فلا يشوبه شرك ولا رياء."], ["المحبة", "أن تحب هذه الكلمة، وما دلّت عليه، وأهلها."]]}], "note": ""}, {"k": "الوضوء", "intro": "الوضوء طهارة بالماء، وهو شرط لصحة الصلاة، ومن أعظم أسباب تكفير الخطايا.", "ev": [["﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾", "المائدة ٦"], ["«لَا يَقْبَلُ اللَّهُ صَلَاةَ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ»", "متفق عليه"], ["«مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا، ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ»", "متفق عليه"]], "groups": [{"h": "خطوات الوضوء", "num": true, "items": [["النية", "تنوي بقلبك الطهارة للصلاة، ولا يُتلفّظ بها."], ["التسمية", "قل: بسم الله."], ["غسل الكفين", "ثلاث مرات."], ["المضمضة والاستنشاق", "تتمضمض وتستنشق الماء ثلاثًا، ثم تستنثر (تُخرج الماء من أنفك)."], ["غسل الوجه", "ثلاثًا، من منابت شعر الرأس إلى أسفل الذقن، ومن الأذن إلى الأذن."], ["غسل اليدين إلى المرفقين", "اليمنى ثم اليسرى، ثلاثًا لكل يد، مع إدخال المرفقين في الغسل."], ["مسح الرأس والأذنين", "مرة واحدة: تمرّ يديك المبلولتين من مقدّم رأسك إلى قفاك ثم ترجعهما، ثم تمسح أذنيك."], ["غسل الرجلين إلى الكعبين", "اليمنى ثم اليسرى، ثلاثًا لكل رجل، مع إدخال الكعبين في الغسل."], ["الذكر بعد الوضوء", "أشهد أن لا إله إلا الله وحده لا شريك له، وأشهد أن محمدًا عبده ورسوله. (رواه مسلم)"]]}, {"h": "فروض الوضوء المنصوص عليها في الآية", "num": false, "items": [["الفروض الأربعة", "غسل الوجه (ومنه المضمضة والاستنشاق)، وغسل اليدين إلى المرفقين، ومسح الرأس (ومنه الأذنان)، وغسل الرجلين إلى الكعبين. والأحوط أداؤه مرتبًا متتابعًا كما توضأ النبي ﷺ."]]}, {"h": "نواقض الوضوء", "num": false, "items": [["الخارج من السبيلين", "كالبول والغائط والريح."], ["زوال العقل", "بالنوم المستغرق أو الإغماء أو الجنون."]]}], "note": "هذا ملخص مبسّط للتعلّم، وقد تختلف بعض التفاصيل بين المذاهب، فاسأل أهل العلم في الجزئيات."}, {"k": "الصلاة (مختصر)", "intro": "الصلاة عمود الدين، وهي الركن الثاني من أركان الإسلام، وأول ما يُحاسَب عليه العبد يوم القيامة من عمله.", "ev": [["﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا﴾", "النساء ١٠٣"], ["«صَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي»", "رواه البخاري"], ["«الصَّلَوَاتُ الْخَمْسُ، وَالْجُمُعَةُ إِلَى الْجُمُعَةِ، وَرَمَضَانُ إِلَى رَمَضَانَ، مُكَفِّرَاتٌ مَا بَيْنَهُنَّ إِذَا اجْتَنَبَ الْكَبَائِرَ»", "رواه مسلم"]], "groups": [{"h": "الصلوات الخمس وعدد ركعاتها", "num": false, "items": [["الفجر", "ركعتان."], ["الظهر", "أربع ركعات."], ["العصر", "أربع ركعات."], ["المغرب", "ثلاث ركعات."], ["العشاء", "أربع ركعات."]]}, {"h": "شروط الصلاة", "num": false, "items": [["قبل أن تبدأ", "الإسلام، والعقل، والتمييز، ودخول الوقت، والطهارة من الحدث والنجاسة، وستر العورة، واستقبال القبلة، والنية."]]}, {"h": "كيف تصلي", "num": true, "items": [["الاستعداد", "توضأ، واستقبل القبلة، وانوِ الصلاة التي تريد بقلبك."], ["تكبيرة الإحرام", "قل: الله أكبر، مع رفع يديك إلى حذو منكبيك، ثم ضع يمناك على يسراك على صدرك."], ["دعاء الاستفتاح (سنة)", "سبحانك اللهم وبحمدك، وتبارك اسمك، وتعالى جدك، ولا إله غيرك."], ["قراءة الفاتحة", "أعوذ بالله من الشيطان الرجيم، بسم الله الرحمن الرحيم، ثم سورة الفاتحة كاملة، وقل بعدها: آمين. ثم اقرأ ما تيسر من القرآن في الركعتين الأوليين."], ["الركوع", "قل: الله أكبر، وانحنِ واضعًا يديك على ركبتيك وظهرك مستوٍ، وقل: سبحان ربي العظيم (ثلاثًا)."], ["الرفع من الركوع", "قل: سمع الله لمن حمده، ثم: ربنا ولك الحمد. (والمأموم يقول: ربنا ولك الحمد)."], ["السجود", "قل: الله أكبر، واسجد على سبعة أعضاء: الجبهة مع الأنف، والكفين، والركبتين، وأطراف القدمين. وقل: سبحان ربي الأعلى (ثلاثًا)."], ["الجلوس بين السجدتين", "قل: الله أكبر، واجلس مطمئنًا وقل: رب اغفر لي. ثم اسجد السجدة الثانية كالأولى."], ["الركعة الثانية", "قم بتكبير، وصلِّ الركعة الثانية كالأولى (من غير دعاء الاستفتاح)."], ["التشهد الأول", "في الصلاة الثلاثية والرباعية تجلس بعد الركعة الثانية فتقول: التحيات لله والصلوات والطيبات، السلام عليك أيها النبي ورحمة الله وبركاته، السلام علينا وعلى عباد الله الصالحين، أشهد أن لا إله إلا الله وأشهد أن محمدًا عبده ورسوله. ثم تقوم لما بقي من الركعات."], ["التشهد الأخير", "في آخر ركعة تجلس فتقرأ التشهد، ثم الصلاة الإبراهيمية: اللهم صلِّ على محمد وعلى آل محمد كما صليت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد، اللهم بارك على محمد وعلى آل محمد كما باركت على إبراهيم وعلى آل إبراهيم إنك حميد مجيد. ثم تستعيذ بالله من عذاب جهنم وعذاب القبر وفتنة المحيا والممات وفتنة المسيح الدجال، وتدعو بما شئت."], ["التسليم", "قل: السلام عليكم ورحمة الله، عن يمينك ثم عن يسارك."]]}, {"h": "أركان الصلاة ومبطلاتها", "num": false, "items": [["أركان الصلاة", "القيام للقادر، وتكبيرة الإحرام، وقراءة الفاتحة، والركوع، والرفع منه، والسجود، والجلوس بين السجدتين، والتشهد الأخير مع الجلوس له، والصلاة على النبي ﷺ فيه، والتسليم، والطمأنينة في الأفعال، والترتيب بينها."], ["مبطلات الصلاة", "الكلام عمدًا، والضحك بصوت، والحركة الكثيرة المتوالية لغير حاجة، والأكل والشرب، وانتقاض الوضوء، وترك ركن أو شرط عمدًا."]]}], "note": "هذا مختصر للتعلّم، وتختلف المذاهب في عدّ بعض الأركان والواجبات والسنن. والأفضل أن تتعلم الصلاة عمليًا ممن يحسنها من أهل العلم."}, {"k": "أركان الإسلام", "intro": "هي الأسس الخمسة التي يقوم عليها بنيان الإسلام، كما بيّنها النبي ﷺ.", "ev": [["«بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ»", "متفق عليه"]], "groups": [{"h": "الأركان الخمسة", "num": true, "items": [["الشهادتان", "أن تشهد أن لا إله إلا الله، وأن محمدًا رسول الله. وبهما يدخل المرء في الإسلام."], ["إقام الصلاة", "خمس صلوات في اليوم والليلة: الفجر، والظهر، والعصر، والمغرب، والعشاء."], ["إيتاء الزكاة", "حق مالي واجب لله في أموال مخصوصة إذا بلغت النصاب وحال عليها الحول، يُعطى لمستحقيه الذين ذكرهم الله في سورة التوبة (الآية ٦٠)."], ["صوم رمضان", "الإمساك عن المفطرات من طلوع الفجر إلى غروب الشمس طوال شهر رمضان."], ["حج البيت", "قصد مكة المكرمة لأداء المناسك، وهو واجب مرة في العمر على من استطاع إليه سبيلًا."]]}], "note": ""}, {"k": "أركان الإيمان", "intro": "الإيمان تصديق بالقلب، وقول باللسان، وعمل بالجوارح. وله ستة أركان بيّنها النبي ﷺ لجبريل عليه السلام حين سأله عن الإيمان.", "ev": [["«أَنْ تُؤْمِنَ بِاللَّهِ، وَمَلَائِكَتِهِ، وَكُتُبِهِ، وَرُسُلِهِ، وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ»", "رواه مسلم"]], "groups": [{"h": "الأركان الستة", "num": true, "items": [["الإيمان بالله", "أن تؤمن بوجوده سبحانه، وبربوبيته وألوهيته، وبأسمائه وصفاته."], ["الإيمان بالملائكة", "عالم غيبي خلقهم الله من نور، يعبدونه ولا يعصونه. منهم جبريل (الوحي)، وميكائيل (المطر)، وإسرافيل (النفخ في الصور)، ومنهم الكرام الكاتبون."], ["الإيمان بالكتب", "أن تؤمن بأن الله أنزل كتبًا على رسله: التوراة، والإنجيل، والزبور، وصحف إبراهيم، والقرآن آخرها وأفضلها، وهو المهيمن عليها."], ["الإيمان بالرسل", "أول الرسل نوح عليه السلام وآخرهم محمد ﷺ. وأولو العزم منهم: نوح وإبراهيم وموسى وعيسى ومحمد عليهم الصلاة والسلام."], ["الإيمان باليوم الآخر", "أن تؤمن بكل ما أخبر به النبي ﷺ مما يكون بعد الموت: فتنة القبر ونعيمه وعذابه، والبعث، والحشر، والحساب، والميزان، والصراط، والجنة والنار."], ["الإيمان بالقدر", "أن تؤمن بأن كل شيء بقضاء الله وقدره، وله أربع مراتب: العلم، والكتابة، والمشيئة، والخلق. قال تعالى: ﴿إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ﴾ (القمر ٤٩)."]]}, {"h": "وبعد الإسلام والإيمان: الإحسان", "num": false, "items": [["الإحسان", "قال النبي ﷺ في حديث جبريل: «أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ». (رواه مسلم)"]]}], "note": ""}];
+function esc(t){ return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function showLrn(i){
+  const t = LRN[i];
+  $("lintro").textContent = t.intro;
+  let h = t.ev.map(e=>'<div class="dalil">'+esc(e[0])+'<small>'+esc(e[1])+'</small></div>').join("");
+  t.groups.forEach(g=>{
+    h += '<h3 class="lh">'+esc(g.h)+'</h3><div class="grid">'+g.items.map((x,k)=>'<div class="card"><b>'+(g.num?'<em class="sn">'+(k+1)+'</em>':'')+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div>').join("")+'</div>';
+  });
+  $("lbody").innerHTML = h;
+  $("lnote").hidden = !t.note; $("lnote").textContent = t.note || "";
+  [...$("ltabs").children].forEach((b,k)=>b.setAttribute("aria-selected", k===i));
+}
+LRN.forEach((t,i)=>{
+  const b = document.createElement("button"); b.role = "tab"; b.textContent = t.k; b.onclick = ()=>showLrn(i);
+  $("ltabs").appendChild(b);
+});
+
 /* ===== التبويبات ===== */
-const VIEWS = [["audio","🎧 الاستماع"],["book","📖 الكتاب"],["quiz","🧒 مسابقة الأطفال"],["family","👨‍👩‍👧 الآل والصحابة"]];
+const VIEWS = [["audio","🎧 الاستماع"],["book","📖 الكتاب"],["quiz","🧒 مسابقة الأطفال"],["family","👨‍👩‍👧 الآل والصحابة"],["learn","🕌 أتعلم ديني الإسلام"]];
 function showView(v){
   if(v==="book") setTimeout(ensureBook, 0);
   VIEWS.forEach(([id],i)=>{ $(id).hidden = id!==v; $("views").children[i].setAttribute("aria-selected", id===v); });
@@ -779,7 +813,7 @@ $("install").onclick = async ()=>{
   $("insHelp").hidden = false;
 };
 
-renderEps(); showFam(0); qStart(0);
+renderEps(); showFam(0); showLrn(0); qStart(0);
 showView(VIEWS.some(v=>"#"+v[0]===location.hash) ? location.hash.slice(1) : "audio");
 /* ابدأ دائمًا من أعلى الصفحة (الشريط والعنوان) */
 if("scrollRestoration" in history) history.scrollRestoration = "manual";
